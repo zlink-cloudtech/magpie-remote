@@ -1,0 +1,11 @@
+{
+  "name": "magpie-remote",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check app.js && node --check vscode-deploy.mjs"
+  }
+}
